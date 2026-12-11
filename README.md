@@ -1,0 +1,1 @@
+# gow-daily-jewel-template
